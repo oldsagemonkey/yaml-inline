@@ -1,0 +1,19 @@
+.yaml-inline-value {
+  color: var(--text-normal);
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-s);
+  padding: 0 0.2em;
+  box-decoration-break: clone;
+}
+
+.yaml-inline-value.is-checkbox {
+  background: none;
+  padding: 0;
+}
+
+.yaml-inline-value.is-checkbox input[type="checkbox"] {
+  margin: 0;
+  vertical-align: middle;
+  opacity: 1;
+  pointer-events: none;
+}
